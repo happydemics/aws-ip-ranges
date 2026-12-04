@@ -44,7 +44,7 @@ GEM
       byebug (~> 11.0)
       pry (>= 0.13, < 0.15)
     racc (1.8.1)
-    rack (3.2.8)
+    rack (3.2.9)
     rackup (2.2.1)
       rack (>= 3)
     rainbow (3.1.1)
